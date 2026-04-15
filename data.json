@@ -1,0 +1,131 @@
+{
+  "company": {
+    "name": "Weathermakers",
+    "tagline": "Heating, Ventilating & Air Conditioning Services",
+    "phone": "+91 98765 43210",
+    "whatsapp": "919876543210",
+    "email": "support@weathermakers.in",
+    "address": "Shop No. 12, Sector 15, PCMC, Pune – 411018",
+    "rating": "4.9",
+    "customers": "1000+",
+    "experience": "10+"
+  },
+  "services": [
+    {
+      "id": "ac",
+      "icon": "❄️",
+      "title": "AC Repair & Installation",
+      "description": "Expert repair, installation & maintenance for all AC brands – split, window & cassette units.",
+      "color": "#0d6efd"
+    },
+    {
+      "id": "ro",
+      "icon": "💧",
+      "title": "RO Water Purifier",
+      "description": "Installation, service & filter replacement for all RO purifier brands across your home.",
+      "color": "#0dcaf0"
+    },
+    {
+      "id": "cctv",
+      "icon": "📷",
+      "title": "CCTV Installation",
+      "description": "Full HD surveillance systems, smart cameras & DVR/NVR setup for homes and offices.",
+      "color": "#6610f2"
+    },
+    {
+      "id": "piping",
+      "icon": "🔧",
+      "title": "Copper Piping",
+      "description": "Professional copper pipe installation & repair for AC and refrigeration systems.",
+      "color": "#fd7e14"
+    },
+    {
+      "id": "amc",
+      "icon": "📋",
+      "title": "AMC Plans",
+      "description": "Annual Maintenance Contracts for complete peace of mind – AC, RO & CCTV bundles.",
+      "color": "#198754"
+    },
+    {
+      "id": "heating",
+      "icon": "🌡️",
+      "title": "Heating Solutions",
+      "description": "Room heater repair, geyser installation & all heating appliance servicing.",
+      "color": "#dc3545"
+    }
+  ],
+  "features": [
+    { "icon": "⚡", "title": "Same-Day Service", "desc": "Book before 2 PM, get service today" },
+    { "icon": "🏆", "title": "Certified Technicians", "desc": "10+ years experienced professionals" },
+    { "icon": "🔧", "title": "All Brands Supported", "desc": "Daikin, Voltas, Blue Star & more" },
+    { "icon": "💰", "title": "Transparent Pricing", "desc": "No hidden charges, fixed rates" },
+    { "icon": "🛡️", "title": "90-Day Warranty", "desc": "Service warranty on all repairs" },
+    { "icon": "📞", "title": "24/7 Support", "desc": "Emergency helpline always available" }
+  ],
+  "testimonials": [
+    {
+      "name": "Rajesh Sharma",
+      "location": "Pune",
+      "rating": 5,
+      "text": "Excellent service! The technician arrived within 2 hours and fixed my AC perfectly. Very professional and affordable.",
+      "service": "AC Repair"
+    },
+    {
+      "name": "Priya Kulkarni",
+      "location": "PCMC",
+      "rating": 5,
+      "text": "I got my RO system serviced and CCTV installed. Amazing team, very clean work and the prices are genuinely fair.",
+      "service": "RO + CCTV"
+    },
+    {
+      "name": "Amit Desai",
+      "location": "Mumbai",
+      "rating": 5,
+      "text": "Best AC installation service in Pune. They were on time, very knowledgeable and left no mess behind. Highly recommend!",
+      "service": "AC Installation"
+    },
+    {
+      "name": "Sneha Patil",
+      "location": "Nashik",
+      "rating": 5,
+      "text": "Took their AMC plan and I have had zero stress since. Quick response every time I raise a service request.",
+      "service": "AMC Plan"
+    },
+    {
+      "name": "Vikram Joshi",
+      "location": "Pune",
+      "rating": 5,
+      "text": "The copper piping work was flawless. Very systematic team that knows their craft. Will definitely use again.",
+      "service": "Copper Piping"
+    }
+  ],
+  "serviceAreas": [
+    { "city": "Pune", "areas": ["Shivajinagar", "Kothrud", "Hadapsar", "Baner"] },
+    { "city": "Mumbai", "areas": ["Andheri", "Thane", "Borivali", "Dadar"] },
+    { "city": "PCMC", "areas": ["Pimpri", "Chinchwad", "Akurdi", "Nigdi"] },
+    { "city": "Nashik", "areas": ["Nashik Road", "Gangapur", "Cidco", "Satpur"] }
+  ],
+  "amcPlans": [
+    {
+      "name": "Basic",
+      "price": "₹1,499",
+      "period": "/year",
+      "services": ["2 AC Services", "1 RO Service", "Free Filters", "Priority Support"],
+      "highlight": false
+    },
+    {
+      "name": "Standard",
+      "price": "₹2,999",
+      "period": "/year",
+      "services": ["4 AC Services", "2 RO Services", "Free Filters", "CCTV Check-up", "24/7 Support"],
+      "highlight": true
+    },
+    {
+      "name": "Premium",
+      "price": "₹4,999",
+      "period": "/year",
+      "services": ["Unlimited AC Services", "Quarterly RO Service", "CCTV Maintenance", "Free Parts (minor)", "Priority 2hr Response"],
+      "highlight": false
+    }
+  ]
+}

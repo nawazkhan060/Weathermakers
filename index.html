@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weathermakers – AC, RO & CCTV Services in Pune</title>
+  <meta name="description" content="Expert AC repair, RO services, CCTV installation & AMC plans in Pune, Mumbai, PCMC & Nashik. Same-day service by certified technicians." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ NAVBAR ═══════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">❄️</span>
+        <span class="logo-text">Weather<span class="logo-accent">makers</span></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li class="dropdown">
+          <a href="#services" class="nav-link">Services <span class="arrow">▾</span></a>
+          <div class="dropdown-menu">
+            <a href="#ac-services">❄️ AC Repair & Installation</a>
+            <a href="#ro-services">💧 RO Water Purifier</a>
+            <a href="#cctv-services">📷 CCTV Installation</a>
+            <a href="#amc-plans">📋 AMC Plans</a>
+          </div>
+        </li>
+        <li><a href="#why-us" class="nav-link">Why Us</a></li>
+        <li><a href="#areas" class="nav-link">Areas</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <a href="tel:+919876543210" class="btn btn-danger nav-call">
+            📞 Call Now
+          </a>
+        </li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+    <div class="hero-content container animate-hero">
+      <div class="hero-badge">⚡ Same-Day Service Available</div>
+      <h1 class="hero-title">
+        Expert AC, RO &<br />
+        <span class="hero-highlight">CCTV Services</span><br />
+        at Your Doorstep
+      </h1>
+      <p class="hero-subtitle">
+        Fast, reliable & affordable solutions by certified technicians.<br />
+        Serving Pune, Mumbai, PCMC & Nashik since 2014.
+      </p>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>1000+</strong>
+          <span>Happy Customers</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>4.9★</strong>
+          <span>Rated Service</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>10+ Years</strong>
+          <span>Experience</span>
+        </div>
+      </div>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary btn-lg">
+          📅 Book Service
+        </a>
+        <a href="tel:+919876543210" class="btn btn-danger btn-lg">
+          📞 Call Now
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ TRUST BAR ═══════════════════════════════ -->
+  <section class="trust-bar">
+    <div class="container">
+      <div class="trust-items">
+        <div class="trust-item">✅ ISO Certified Technicians</div>
+        <div class="trust-divider">•</div>
+        <div class="trust-item">⚡ Same-Day Guarantee</div>
+        <div class="trust-divider">•</div>
+        <div class="trust-item">🛡️ 90-Day Service Warranty</div>
+        <div class="trust-divider">•</div>
+        <div class="trust-item">💰 No Hidden Charges</div>
+        <div class="trust-divider">•</div>
+        <div class="trust-item">📞 24/7 Emergency Support</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ SERVICES GRID ═══════════════════════════════ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Our Services</span>
+        <h2 class="section-title">Everything You Need,<br /><span class="text-blue">Under One Roof</span></h2>
+        <p class="section-subtitle">Professional home services with certified technicians across all major brands</p>
+      </div>
+
+      <div class="services-grid" id="servicesGrid">
+        <!-- Populated by JS from data.json -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ WHY CHOOSE US ═══════════════════════════════ -->
+  <section class="section why-us-section" id="why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Why Weathermakers</span>
+        <h2 class="section-title">The <span class="text-blue">Premium Standard</span><br />in Home Services</h2>
+      </div>
+      <div class="features-grid" id="featuresGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ AC SERVICES ═══════════════════════════════ -->
+  <section class="section service-detail" id="ac-services">
+    <div class="container">
+      <div class="service-detail-grid reveal">
+        <div class="service-detail-image">
+          <div class="service-img-placeholder ac-gradient">
+            <div class="service-img-icon">❄️</div>
+            <div class="floating-badge badge-top">All Brands</div>
+            <div class="floating-badge badge-bottom">Same Day</div>
+          </div>
+        </div>
+        <div class="service-detail-content">
+          <span class="section-badge">AC Services</span>
+          <h2>Complete <span class="text-blue">AC Solutions</span> for Every Home</h2>
+          <p class="service-desc">From installation to emergency repairs, our certified AC technicians handle everything — split, window, cassette & central AC systems across all major brands.</p>
+          <ul class="service-list">
+            <li>✅ AC Installation (Split / Window / Cassette)</li>
+            <li>✅ AC Gas Refilling (R32, R410A, R22)</li>
+            <li>✅ Deep Cleaning & Servicing</li>
+            <li>✅ Compressor Replacement</li>
+            <li>✅ PCB & Remote Repair</li>
+            <li>✅ Copper Piping & Bracket Fixing</li>
+          </ul>
+          <div class="service-ctas">
+            <a href="#contact" class="btn btn-primary">Book AC Service</a>
+            <a href="tel:+919876543210" class="btn btn-outline-danger">📞 Call Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ RO SERVICES ═══════════════════════════════ -->
+  <section class="section service-detail bg-light-section" id="ro-services">
+    <div class="container">
+      <div class="service-detail-grid reverse reveal">
+        <div class="service-detail-content">
+          <span class="section-badge">RO Services</span>
+          <h2>Pure Water,<br /><span class="text-blue">Guaranteed</span></h2>
+          <p class="service-desc">Get crystal-clear drinking water with our expert RO purifier services. We work with Kent, Aquaguard, Livpure, HUL Pureit, and all other brands.</p>
+          <ul class="service-list">
+            <li>✅ RO Purifier Installation</li>
+            <li>✅ Filter & Membrane Replacement</li>
+            <li>✅ Motor & Pump Repair</li>
+            <li>✅ TDS & Water Quality Testing</li>
+            <li>✅ AMC for Water Purifiers</li>
+            <li>✅ UV & UF System Servicing</li>
+          </ul>
+          <div class="service-ctas">
+            <a href="#contact" class="btn btn-primary">Book RO Service</a>
+            <a href="tel:+919876543210" class="btn btn-outline-danger">📞 Call Now</a>
+          </div>
+        </div>
+        <div class="service-detail-image">
+          <div class="service-img-placeholder ro-gradient">
+            <div class="service-img-icon">💧</div>
+            <div class="floating-badge badge-top">TDS Testing</div>
+            <div class="floating-badge badge-bottom">All Brands</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CCTV SERVICES ═══════════════════════════════ -->
+  <section class="section service-detail" id="cctv-services">
+    <div class="container">
+      <div class="service-detail-grid reveal">
+        <div class="service-detail-image">
+          <div class="service-img-placeholder cctv-gradient">
+            <div class="service-img-icon">📷</div>
+            <div class="floating-badge badge-top">HD Cameras</div>
+            <div class="floating-badge badge-bottom">Remote View</div>
+          </div>
+        </div>
+        <div class="service-detail-content">
+          <span class="section-badge">CCTV Services</span>
+          <h2>Smart Security <span class="text-blue">Around the Clock</span></h2>
+          <p class="service-desc">Protect your home and business with our professional CCTV installation services. Full HD, night vision, remote monitoring & cloud storage options available.</p>
+          <ul class="service-list">
+            <li>✅ IP & Analog Camera Installation</li>
+            <li>✅ DVR / NVR Setup & Configuration</li>
+            <li>✅ Night Vision & PTZ Cameras</li>
+            <li>✅ Mobile Remote Viewing Setup</li>
+            <li>✅ Cable Laying & Concealment</li>
+            <li>✅ Annual Maintenance Contracts</li>
+          </ul>
+          <div class="service-ctas">
+            <a href="#contact" class="btn btn-primary">Book CCTV Service</a>
+            <a href="tel:+919876543210" class="btn btn-outline-danger">📞 Call Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ AMC PLANS ═══════════════════════════════ -->
+  <section class="section bg-light-section" id="amc-plans">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">AMC Plans</span>
+        <h2 class="section-title">Annual Maintenance<br /><span class="text-blue">Contracts</span></h2>
+        <p class="section-subtitle">One plan, zero stress. Complete coverage for your AC, RO & CCTV systems.</p>
+      </div>
+      <div class="amc-grid" id="amcGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ HOW IT WORKS ═══════════════════════════════ -->
+  <section class="section how-it-works">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Simple Process</span>
+        <h2 class="section-title">How It <span class="text-blue">Works</span></h2>
+        <p class="section-subtitle">Get your service booked and done in 4 easy steps</p>
+      </div>
+      <div class="steps-container">
+        <div class="step reveal">
+          <div class="step-number">01</div>
+          <div class="step-icon">📱</div>
+          <h3>Book Service</h3>
+          <p>Call us, WhatsApp, or fill the form below to schedule your service at a convenient time.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">02</div>
+          <div class="step-icon">👨‍🔧</div>
+          <h3>Technician Assigned</h3>
+          <p>A certified technician is assigned and you receive their details with ETA via SMS.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">03</div>
+          <div class="step-icon">🔧</div>
+          <h3>Work Completed</h3>
+          <p>Our expert arrives on time, completes the job professionally & cleans up after.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step reveal">
+          <div class="step-number">04</div>
+          <div class="step-icon">✅</div>
+          <h3>Pay & Relax</h3>
+          <p>Pay only after the work is done. Cash, UPI, card — all options accepted.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ TESTIMONIALS ═══════════════════════════════ -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Customer Reviews</span>
+        <h2 class="section-title">Loved by <span class="text-blue">1000+ Customers</span></h2>
+        <p class="section-subtitle">Don't take our word for it — here's what our customers say</p>
+      </div>
+
+      <div class="testimonials-wrapper">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+      <div class="testimonials-dots" id="testimonialsDots"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ SERVICE AREAS ═══════════════════════════════ -->
+  <section class="section bg-light-section" id="areas">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Coverage</span>
+        <h2 class="section-title">We Serve <span class="text-blue">Across Maharashtra</span></h2>
+        <p class="section-subtitle">Fast, reliable service in your city and nearby areas</p>
+      </div>
+      <div class="areas-grid" id="areasGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CTA BANNER ═══════════════════════════════ -->
+  <section class="cta-banner">
+    <div class="cta-bg-pattern"></div>
+    <div class="container cta-content reveal">
+      <div class="cta-badge">🚨 Emergency Service Available</div>
+      <h2>Need Urgent Repair?<br />We're Available <span>24/7!</span></h2>
+      <p>Don't sweat it — our technicians are on standby around the clock for emergency AC, RO & CCTV issues.</p>
+      <div class="cta-actions">
+        <a href="tel:+919876543210" class="btn btn-white btn-lg">📞 Call Now – 98765 43210</a>
+        <a href="https://wa.me/919876543210" target="_blank" class="btn btn-whatsapp btn-lg">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT ═══════════════════════════════ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Get In Touch</span>
+        <h2 class="section-title">Book a <span class="text-blue">Service Today</span></h2>
+        <p class="section-subtitle">Fill in the form below and our team will call you back within 30 minutes</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <strong>Call Us</strong>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">💬</div>
+              <div>
+                <strong>WhatsApp</strong>
+                <a href="https://wa.me/919876543210" target="_blank">+91 98765 43210</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:support@weathermakers.in">support@weathermakers.in</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Address</strong>
+                <span>Shop No. 12, Sector 15, PCMC, Pune – 411018</span>
+              </div>
+            </div>
+            <div class="contact-hours">
+              <h4>Working Hours</h4>
+              <p>Mon – Sat: 8:00 AM – 9:00 PM</p>
+              <p>Sunday: 9:00 AM – 6:00 PM</p>
+              <p class="emergency-note">🚨 Emergency: 24/7</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input type="text" id="name" name="name" placeholder="Rajesh Sharma" required />
+                <span class="form-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+                <span class="form-error" id="phoneError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Required *</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service...</option>
+                <option value="ac-repair">AC Repair</option>
+                <option value="ac-install">AC Installation</option>
+                <option value="ac-service">AC Servicing / Cleaning</option>
+                <option value="ro-service">RO Purifier Service</option>
+                <option value="ro-install">RO Installation</option>
+                <option value="cctv-install">CCTV Installation</option>
+                <option value="cctv-repair">CCTV Repair</option>
+                <option value="copper-piping">Copper Piping</option>
+                <option value="amc">AMC Plan</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="form-error" id="serviceError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message (Optional)</label>
+              <textarea id="message" name="message" rows="4" placeholder="Describe your issue or requirement..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-full">
+              <span class="btn-text">📅 Book Service Now</span>
+              <span class="btn-loader" style="display:none;">Processing...</span>
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess" style="display:none;">
+            <div class="success-icon">✅</div>
+            <h3>Booking Received!</h3>
+            <p>Thank you! Our team will call you within 30 minutes to confirm your booking.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <span class="logo-icon">❄️</span>
+            <span class="logo-text">Weather<span class="logo-accent">makers</span></span>
+          </a>
+          <p>Premium HVAC, RO & CCTV services since 2014. Trusted by 1000+ homes and businesses across Maharashtra.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook" class="social-link">f</a>
+            <a href="#" aria-label="Instagram" class="social-link">in</a>
+            <a href="#" aria-label="YouTube" class="social-link">▶</a>
+            <a href="#" aria-label="Google" class="social-link">G</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#areas">Service Areas</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#ac-services">AC Repair & Installation</a></li>
+            <li><a href="#ro-services">RO Water Purifier</a></li>
+            <li><a href="#cctv-services">CCTV Installation</a></li>
+            <li><a href="#ac-services">Copper Piping</a></li>
+            <li><a href="#amc-plans">AMC Plans</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li>📞 <a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li>💬 <a href="https://wa.me/919876543210">WhatsApp</a></li>
+            <li>📧 <a href="mailto:support@weathermakers.in">support@weathermakers.in</a></li>
+            <li>📍 PCMC, Pune – 411018</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Weathermakers. All rights reserved.</p>
+        <p>Made with ❤️ in Pune, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════ FLOATING BUTTONS ═══════════════════════════════ -->
+  <a href="https://wa.me/919876543210" class="float-whatsapp" target="_blank" aria-label="WhatsApp">
+    💬
+  </a>
+
+  <!-- ═══════════════════════════════ STICKY MOBILE BAR ═══════════════════════════════ -->
+  <div class="sticky-bar">
+    <a href="tel:+919876543210" class="sticky-btn sticky-call">
+      📞 Call Now
+    </a>
+    <a href="https://wa.me/919876543210" class="sticky-btn sticky-whatsapp" target="_blank">
+      💬 WhatsApp
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
